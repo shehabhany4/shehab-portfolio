@@ -29,7 +29,7 @@ const Contact = () => {
   const t = translations[language].contact;
 
   const contactInfo = [
-    { icon: faEnvelope,     text: "shehab.2005@outlook.com", href: "mailto:shehab.2005@outlook.com", label: "Email"    },
+    { icon: faEnvelope,     text: "shehabhany4@outlook.com", href: "mailto:shehabhany4@outlook.com", label: "Email"    },
     { icon: faPhone,        text: "+20 109 782 0873",         href: "https://wa.me/201097820873",    label: "Phone"    },
     { icon: faMapMarkerAlt, text: "Egypt 🇪🇬",               href: null,                             label: "Location" },
   ];
