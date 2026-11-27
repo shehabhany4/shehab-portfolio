@@ -1,16 +1,59 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🌐 Shehab Hany – Portfolio
 
-Currently, two official plugins are available:
+**My personal portfolio website: bilingual (English / Arabic), with light and dark themes.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+[![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com)
 
-## React Compiler
+[**Live Demo**](https://shehabhany4-portfolio.vercel.app)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<img src="./public/preview.png" alt="Portfolio preview" width="85%" />
 
-## Expanding the ESLint configuration
+</div>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Features
+
+- 🌍 **Bilingual** – English and Arabic (with RTL support) using i18next
+- 🌗 **Light / dark mode**, remembered between visits
+- 🎨 **Animated background** drawn on a canvas, reacting to the theme and mouse movement
+- 🧩 **Sections:** Hero, About, Skills, Education, Work Experience, Projects, Certificates, Contact
+- 📬 **Contact form** that sends messages by email through EmailJS
+- 📱 **Fully responsive** layout
+
+## 🛠️ Tech Stack
+
+| Area | Tools |
+|---|---|
+| Framework | React 19, Vite |
+| UI | Bootstrap 5, React-Bootstrap, animate.css |
+| Icons | Font Awesome, React Icons |
+| i18n | i18next, react-i18next |
+| Contact form | EmailJS |
+| Deployment | Vercel |
+
+## ⚙️ Run Locally
+
+```bash
+git clone https://github.com/shehabhany4/shehab-portfolio.git
+cd shehab-portfolio
+npm install
+npm run dev
+```
+
+To use your own EmailJS account, create a `.env` file:
+
+```env
+VITE_EMAILJS_SERVICE_ID=your_service_id
+VITE_EMAILJS_TEMPLATE_ID=your_template_id
+```
+
+## 📬 Contact
+
+- 📧 shehabhany4@outlook.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/shehab-hany)
+- 🐙 [GitHub](https://github.com/shehabhany4)
