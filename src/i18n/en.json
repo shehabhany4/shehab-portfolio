@@ -122,45 +122,45 @@
     ]
   },
   "projects": {
-    "title": "My Projects",
-    "subtitle": "A curated showcase of interfaces, tools & experiments",
-    "selectedWork": "Selected Work",
-    "viewLive": "View Live",
-    "github": "GitHub",
-    "liveDemo": "Live Demo",
-    "items": [
-      {
-  "title": "Homi",
-  "description": "A modern web platform for exploring and purchasing architectural house plans, featuring an interactive construction cost calculator and a powerful admin dashboard.",
-  "category": "Web Platform"
+  "title": "My Projects",
+  "subtitle": "A curated showcase of interfaces, tools & experiments",
+  "selectedWork": "Selected Work",
+  "viewLive": "View Live",
+  "github": "GitHub",
+  "liveDemo": "Live Demo",
+  "items": [
+    {
+      "title": "SH-BoardHub",
+      "description": "A Kanban project management platform with drag & drop boards, role-based workspaces, activity log, analytics dashboard and an AI assistant that sets up workspaces from plain language. Supports dark/light themes and English/Arabic (RTL).",
+      "category": "Full-Stack Web App"
+    },
+    {
+      "title": "Homi",
+      "description": "A modern web platform for exploring and purchasing architectural house plans, featuring an interactive construction cost calculator and a powerful admin dashboard.",
+      "category": "Web Platform"
+    },
+    {
+      "title": "E-Book Store",
+      "description": "Modern e-commerce platform for digital books with cart & filtering.",
+      "category": "E-Commerce"
+    },
+    {
+      "title": "Studying Online is Much Easier",
+      "description": "A modern and responsive studying online platform built with clean UI and smooth experience.",
+      "category": "Web App"
+    },
+    {
+      "title": "Healthy Delicious Food",
+      "description": "Healthy meal service providing balanced, tasty dishes crafted from fresh, high-quality ingredients.",
+      "category": "Healthy Food Service"
+    },
+    {
+      "title": "Afaq Stores",
+      "description": "An online store for browsing and purchasing beauty and personal care products with features for product search and shopping cart management.",
+      "category": "E-Commerce"
+    }
+  ]
 },
-      {
-        "title": "E-Book Store",
-        "description": "Modern e-commerce platform for digital books with cart & filtering.",
-        "category": "E-Commerce"
-      },
-      {
-        "title": "Studying Online is Much Easier",
-        "description": "A modern and responsive studying online platform built with clean UI and smooth experience.",
-        "category": "Web App"
-      },
-      {
-        "title": "Landing Page",
-        "description": "Responsive modern landing page with smooth scroll & animations.",
-        "category": "UI Design"
-      },
-      {
-        "title": "Healthy Delicious Food",
-        "description": "Healthy meal service providing balanced, tasty dishes crafted from fresh, high-quality ingredients.",
-        "category": "Healthy Food Service"
-      },
-      {
-  "title": "Afaq Stores",
-  "description": "An online store for browsing and purchasing beauty and personal care products with features for product search and shopping cart management.",
-  "category": "E-Commerce"
-}
-    ]
-  },
   "certificates": {
     "title": "Certificates",
     "subtitle": "A collection of earned recognitions and professional milestones",
