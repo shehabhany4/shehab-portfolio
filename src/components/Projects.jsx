@@ -18,7 +18,7 @@ import {
   SiMongodb,
   SiSupabase,
 } from "react-icons/si";
-import project1Image from "../assets/Projects/SH-Board.png";
+import project1Image from "../assets/Projects/Sh-Board.png";
 import project2Image from "../assets/Projects/homi.png";
 import project3Image from "../assets/Projects/EBook.png";
 import project4Image from "../assets/Projects/studying.png";
