@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "About Me",
-    "bio": "I'm a passionate Frontend Developer from Egypt with 1+ year of hands-on experience crafting modern, responsive web interfaces. I've completed 10+ projects and gained real-world experience through 3+ internships. I love turning ideas into clean, performant, and pixel-perfect experiences using HTML, CSS, JavaScript, Bootstrap, and React.",
+    "bio": "I'm a Frontend Developer from Egypt with 1+ year of hands-on experience crafting modern, responsive web interfaces. I've completed 10+ projects and gained real-world experience through a front-end internship at PureSoft and three training programmes, including the DEPI and MCIT React track. I love turning ideas into clean, performant, and pixel-perfect experiences using React, TypeScript, JavaScript, HTML and CSS, with Node and Express on the backend.",
     "birthday": "Birthday",
     "location": "Location",
     "locationValue": "Menofeya, Egypt",
