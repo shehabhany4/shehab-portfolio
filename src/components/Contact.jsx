@@ -30,7 +30,7 @@ const Contact = () => {
 
   const contactInfo = [
     { icon: faEnvelope,     text: "shehabhany4@outlook.com", href: "mailto:shehabhany4@outlook.com", label: "Email"    },
-    { icon: faPhone,        text: "+20 109 782 0873",         href: "https://wa.me/201097820873",    label: "Phone"    },
+    { icon: faPhone,        text: "+20 1035909275",         href: "https://wa.me/201035909275",    label: "Phone"    },
     { icon: faMapMarkerAlt, text: "Egypt 🇪🇬",               href: null,                             label: "Location" },
   ];
 
